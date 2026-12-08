@@ -8,14 +8,14 @@
 
 <div align="center">
     <a href="https://ziit.app">Website</a>
-    <span> • </span>
-    <a href="https://github.com/0pandadev/ziit">Ziit Github</a>
-    <span> • </span>
+    <span> · </span>
+    <a href="https://github.com/0pandadev/ziit">Ziit</a>
+    <span> · </span>
     <a href="#setup">Setup</a>
-    <span> • </span>
+    <span> · </span>
     <a href="https://github.com/0pandadev/ziit-vscode/issues">Issues</a>
-    <span> • </span>
-    <a href="https://discord.gg/Y7SbYphVw9">Discord</a>
+    <span> · </span>
+    <a href="https://discord.gg/8qUzCBydmC">Discord</a>
 </div>
 
 ## Installation
